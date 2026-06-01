@@ -85,7 +85,7 @@ Software Engineer from Jeddah, Saudi Arabia 🇸🇦 — I build scalable, secur
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=FerasAlhkodari&hide_border=true&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=FerasAlkhodari&hide_border=true&theme=tokyonight)
 
 </div>
 
